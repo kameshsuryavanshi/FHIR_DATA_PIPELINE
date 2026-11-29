@@ -1,0 +1,22 @@
+[project]
+name = "fhir-health-equity-pipeline"
+version = "0.1.0"
+description = "Enterprise-grade local-first synthetic FHIR health-equity analytics and intelligence platform."
+readme = "README.md"
+authors = [
+    { name = "Kamesh Suryavanshi" }
+]
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "dbt-duckdb>=1.9.0",
+    "duckdb>=1.1.0",
+    "opentelemetry-sdk>=1.37.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/kameshsuryavanshi/FHIR_DATA_PIPELINE"
+Repository = "https://github.com/kameshsuryavanshi/FHIR_DATA_PIPELINE"
+LinkedIn = "https://www.linkedin.com/in/kamesh-suryavanshi-1ba41a202/"
+
+[tool.uv]
+package = false
