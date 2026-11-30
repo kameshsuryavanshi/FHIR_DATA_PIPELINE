@@ -22,18 +22,6 @@ This project demonstrates the data platform patterns behind clinical healthcare 
 
 ---
 
-## 💼 Resume Highlights (For Data Engineering & Healthcare Analytics Roles)
-
-> **Quick copy-paste bullet points for your resume:**
-> - **Engineered an End-to-End FHIR Health Data Pipeline**: Built a local-first clinical data platform in Python and DuckDB that ingests, validates, and transforms 350+ multi-source FHIR-shaped resources across 60+ longitudinal synthetic patient profiles.
-> - **Constructed Medallion Architecture with dbt Core**: Implemented Bronze raw ingestion, Silver clinical normalization (Patients, Conditions, Observations, Encounters), and Gold decision marts with **39 automated dbt data tests** verifying referential integrity, clinical A1c plausibility, and accepted code standards.
-> - **Automated Schema Quarantine & HIPAA Safe Harbor Masking**: Built real-time quarantine routing that isolates malformed records with complete lineage and audit metadata, coupled with privacy-preserving tokenization and ZIP3/Age-band de-identification for regulatory compliance.
-> - **Version-Aware FHIR Migration Workbench**: Developed an interactive workbench supporting R4, R4B, and R5 schema comparison, unmapped blob provenance tracking, and policy-driven forced conversion with audit notes.
-> - **Full-Stack Observability & CI/CD**: Integrated OpenTelemetry span tracing for pipeline latency and failure triage, combined with an automated GitHub Actions CI/CD test harness achieving 100% test pass rates.
-
----
-
-## TL;DR
 
 This repo is a portfolio-grade healthcare data engineering demo. It uses synthetic FHIR-shaped data to show how multi-source clinical records can be ingested, validated, quarantined, modeled with dbt, tested, privacy-masked, and surfaced in stakeholder-ready dashboards.
 
