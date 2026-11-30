@@ -55,25 +55,20 @@ The dashboard opens with this health check so a reviewer can immediately see run
 
 ### Current State
 
-![Current State dashboard view for the FHIR Health Equity Pipeline](dashboards/screenshots/static-preview.png)
-
 Use Current State for the executive scan: cohort size, care-gap rate, dbt health, quarantine risk, care-gap signal, source-quality watchlist, and run fidelity trend.
 
 ### What's In Process
 
-![What's in process dashboard view for the FHIR Health Equity Pipeline](dashboards/screenshots/dashboard-process-view.png)
 
 Use What's in process for operational review: pipeline stages, source feed rollup, source-quality watchlist, OTel trace waterfall, and fidelity trend. The Pipeline Monitor button opens simulated restart, slow-run, local synthetic-load, and quarantine archive controls.
 
 ### Detailed View
 
-![Detailed dashboard view with patient-level controls](dashboards/screenshots/dashboard-detail-view.png)
 
 Use Detailed view when you want everything: English-first language segmentation, age-band distribution, failed-record masking detail, source rollups, fidelity trend, OTel tracing, and the patient-level care-gap table with search, filters, date range, paging, sorting, CSV export, and a single-record `View` modal with masked analytics fields.
 
 ## Mapping Workbench Preview
 
-![FHIR Mapping Workbench with version-aware mapping controls](dashboards/screenshots/fhir-mapping-workbench.png)
 
 Use the FHIR Mapping Workbench to compare R4/R4B/R5 schema support, inspect unmapped blob candidates, simulate a higher-version migration, choose a forced FHIR target type such as Observation, QuestionnaireResponse, ServiceRequest, Communication, DocumentReference, Extension, or Basic, and record forced conversion notes with an audit rationale.
 
