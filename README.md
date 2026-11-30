@@ -49,8 +49,6 @@ What to notice:
 
 ### Launch System Health
 
-![System health launch modal for the FHIR Health Equity Pipeline](dashboards/screenshots/dashboard-system-health.png)
-
 The dashboard opens with this health check so a reviewer can immediately see run fidelity, loaded resources, quarantine count, care-gap signal, and source feed count. Use it to jump into Current State, the Pipeline Monitor, or the Detailed Dashboard.
 
 ### Current State
